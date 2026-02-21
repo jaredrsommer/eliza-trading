@@ -1,0 +1,9 @@
+vectorbt==0.26.2
+ccxt==4.3.89
+fastapi==0.115.5
+uvicorn==0.32.1
+pandas==2.2.3
+numpy==1.26.4
+ta==0.11.0
+pydantic==2.10.3
+python-dotenv==1.0.1
